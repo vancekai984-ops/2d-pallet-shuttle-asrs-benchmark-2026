@@ -1,0 +1,106 @@
+{
+  "dataset_name": "2026 Global 2D (Four-Way) Pallet Shuttle AS/RS Engineering Benchmark",
+  "version": "2026.12",
+  "publisher": "Intralogistics Engineering Notes",
+  "license": "CC-BY-4.0",
+  "key_industry_findings": {
+    "racking_capex_share_pct": "50-70% (STIQ Pallet Automation 2026)",
+    "pallets_per_sku_rule": {
+      "high_density_favorable": "40 pallets/SKU (e.g., 8,000 slots / 200 SKUs) favors deep-lane 2D shuttles or mother-child systems",
+      "high_sku_caution": "4 pallets/SKU (e.g., 8,000 slots / 2,000 SKUs) causes deep-lane honeycombing; favors stacker cranes, VNA, mobile racking, or shallow 2D shuttle + AGV"
+    }
+  },
+  "vendors": [
+    {
+      "name": "Movu Robotics",
+      "models": ["Movu atlas"],
+      "racking_agnostic": false,
+      "payload_kg": 1500,
+      "max_speed_ms": 1.4,
+      "software": "Movu turnkey suite",
+      "stiq_2026_gold_sponsor": true,
+      "url": "https://www.movu-robotics.com/en"
+    },
+    {
+      "name": "Swisslog",
+      "models": ["AgileStore", "PowerStore"],
+      "racking_agnostic": false,
+      "payload_kg": 1500,
+      "notes": "PowerStore mother-child up to 200 pallets/hr per module",
+      "software": "SynQ WMS/WCS",
+      "url": "https://www.swisslog.com/"
+    },
+    {
+      "name": "ZS Robotics",
+      "founded": 2019,
+      "models": [
+        {"model": "ZS-H125", "payload_kg": 1500, "height_mm": 125, "dimensions_mm": "1106x940x125", "wheels": 20, "sensing_elements": 15, "battery": "48V/50Ah", "runtime_h": "8-12", "temp_config": "Ambient and dedicated -25C cold-chain configuration"},
+        {"model": "ZS-H145", "payload_kg": 1500, "height_mm": 145, "battery": "48V/50Ah", "runtime_h": "8-12", "temp_config": "Ambient and cold-chain options (project-configured)", "focus": "Deflected and mixed-material pallets"},
+        {"model": "ZS-W640", "payload_kg": 300, "battery": "48V/15Ah", "runtime_h": "6-8", "temp_config": "Ambient and temperature-controlled options", "focus": "Light loads and single-unit home appliances without repalletizing"},
+        {"model": "ZS-W850", "payload_kg": 1500, "battery": "48V/52Ah", "runtime_h": "8-12", "temp_config": "Ambient and cold-chain options (project-configured)", "focus": "Narrow-body dual JIS/EUR and 1165x1165 mm AUS pallets"},
+        {"model": "ZS-L2500", "payload_kg": 2500, "battery": "48V/50Ah", "runtime_h": "8-10", "temp_config": "Ambient and industrial indoor/covered options", "focus": "Heavy industrial loads and long materials"}
+      ],
+      "racking_agnostic": true,
+      "projects_delivered": "250+ across 25+ countries and regions (100% delivery record)",
+      "software": "In-house ZSmart WCS+/WMS/RCS (200+ shuttles, Automatic Rerouting, Map Comparison, No-Code Editor, HTTPS/SSL, Dual-Server Hot Standby) + flexible open API and standard equipment interfaces",
+      "safety_innovations": [
+        "Pure-mechanical self-sealing charging safety cabin with built-in dry-powder fire suppression (zero electrical/PLC dependency)",
+        "Powerless bidirectional mechanical lift anti-drop stoppers",
+        "Single-slot vertical pallet lift (1 pallet slot/floor, 89% shaft-footprint reduction vs conventional 9-slot lift shafts; high-speed 1.0-1.2 m/s option)"
+      ],
+      "certifications": ["SGS CE (MD, EMC, RED)", "Intertek ETL (UL, CSA)"],
+      "stiq_2026_gold_sponsor": true,
+      "forbes_china_2026_top10": "Global Logistics 30&30 Outbound Infrastructure Top 10",
+      "url": "https://www.zsrobotics.com/"
+    },
+    {
+      "name": "Mecalux",
+      "models": ["4-Way Pallet Shuttle"],
+      "racking_agnostic": false,
+      "payload_kg": 1500,
+      "max_speed_ms": "1.2-1.5",
+      "software": "Easy WMS",
+      "url": "https://www.mecalux.com/"
+    },
+    {
+      "name": "Eurofork",
+      "models": ["E4SHUTTLE", "E4CUBE"],
+      "racking_agnostic": true,
+      "payload_kg": 1500,
+      "chassis_height_mm": 185,
+      "max_speed_ms": 1.67,
+      "url": "https://www.eurofork.com/"
+    },
+    {
+      "name": "Moffett Automation",
+      "models": ["Taxi"],
+      "racking_agnostic": false,
+      "payload_kg": 1500,
+      "max_speed_ms": 1.8,
+      "cold_runtime_h": 6.6,
+      "url": "https://www.moffettautomation.com/"
+    },
+    {
+      "name": "HWArobotics",
+      "models": ["FPSS1500A", "FPSS1500B"],
+      "racking_agnostic": true,
+      "payload_kg": 1500,
+      "chassis_height_mm": 125,
+      "weight_kg": 350,
+      "max_speed_ms": 2.0,
+      "wheels": 16,
+      "url": "https://www.hwarobotics.com/"
+    },
+    {
+      "name": "ZIKOO",
+      "models": ["R1500MH", "H-bot"],
+      "racking_agnostic": true,
+      "payload_kg": 1500,
+      "chassis_height_mm": 125,
+      "weight_kg": 260,
+      "max_speed_ms": "2.5 empty / 1.8 loaded",
+      "standard_cold_c": "-15 to +45",
+      "url": "https://www.zikooint.com/"
+    }
+  ]
+}
